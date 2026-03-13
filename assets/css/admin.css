@@ -1,0 +1,452 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+/* HEADER */
+
+.admin-header {
+  background: #1f2d3d;
+  color: white;
+  padding: 15px 0;
+}
+
+.admin-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area img {
+  width: 60px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #ecf0f1;
+  font-weight: 500;
+  font-size: 15px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #f1c40f;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.nav-menu a:hover {
+  color: #f1c40f;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.burger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  display: block;
+  border-radius: 3px;
+}
+
+/* HEADER END */
+
+/* DASHBOARD */
+
+.judul {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.admin-card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.admin-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: #333;
+}
+
+/* DASHBOARD END */
+
+/* TABEL*/
+
+.admin-action {
+  padding: 15px;
+}
+
+.admin-table {
+  margin-left: 4%;
+  width: 92%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-table th {
+  background: #2c3e50;
+  color: white;
+  padding: 12px;
+}
+
+.admin-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-table td:nth-child(4) {
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+/* TABEL END */
+
+/* AKSI */
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+  padding: 8px 40px;
+  margin-top: 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-primary1 {
+  background: #3498db;
+  color: white;
+  padding: 8px 40px;
+  margin-top: 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-edit {
+  background: #f39c12;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-back {
+  background: #7f8c8d;
+  color: white;
+  padding: 8px 14px;
+  margin-left: 3%;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-back1 {
+  background: #7f8c8d;
+  color: white;
+  padding: 8px 14px;
+  margin-left: 3%;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* AKSI END */
+
+/* FOOTER */
+
+.admin-footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #1f2d3d;
+  color: white;
+}
+
+/* FOOTER END */
+
+/* CRUD */
+
+.form-card {
+  background: white;
+  padding: 30px;
+  margin-top: 20px;
+  margin-left: 3%;
+  margin-right: 3%;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-card label {
+  display: block;
+  margin-top: 10px;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* CRUD END */
+
+/* LOGIN */
+
+.login-body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #1f2d3d, #34495e);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-header {
+  text-align: center;
+  color: white;
+  margin-top: 40px;
+}
+
+.login-header h1 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.login-header p {
+  margin-top: 5px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: white;
+  padding: 35px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.login-form {
+  text-align: left;
+}
+
+.login-form label {
+  font-size: 14px;
+  margin-top: 10px;
+  display: block;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #2980b9;
+}
+
+.login-error {
+  background: #f8d7da;
+  color: #842029;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.btn-back-login {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #555;
+}
+
+.btn-back-login:hover {
+  color: #000;
+}
+
+/* LOGIN END */
+
+@media (max-width: 768px) {
+  /* HEADER */
+
+  .burger {
+    display: flex;
+  }
+
+  nav {
+    position: relative;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 40px;
+    left: 68px;
+    background: #2c3e50;
+    flex-direction: column;
+    width: 100px;
+    padding: 20px;
+    gap: 20px;
+    display: none;
+    border-radius: 8px 0 0 8px;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+
+  .burger span {
+    transition: all 0.3s ease;
+  }
+
+  /* HEADER END */
+
+  /* DASHBOARD */
+
+  .admin-card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .admin-card {
+    width: 90%;
+    text-align: center;
+  }
+
+  /* DASHBOARD END */
+
+  /* TABLE */
+
+  .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .admin-table {
+    min-width: 650px;
+  }
+
+  /* TABLE END */
+
+  /* ACTION */
+
+  .admin-action {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn-primary {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .btn-back {
+    margin-left: 0;
+    margin-bottom: 0;
+    text-align: center;
+  }
+
+  .btn-back1 {
+    margin-left: 12px;
+    margin-bottom: 100px;
+    text-align: center;
+  }
+
+  .btn-primary1 {
+    padding: 1px 100px;
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  /* ACTION END */
+}
